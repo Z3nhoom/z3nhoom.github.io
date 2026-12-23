@@ -9,7 +9,7 @@
 <meta property="og:description" content="SQL, Power BI, Snowflake and reporting automation.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700&family=Inter:wght@400;600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1a17);--ink:light-dark(#10211d,#eaf3ee);--soft:light-dark(#4b5d58,#a9bbb4);--rule:light-dark(#c9d5d0,#2b433d);--deep:#00463c;--lime:#e6f5c8;--coral:#ff6f59;--field:light-dark(#e6f5c8,#12332c);--mute:light-dark(#9fb3ac,#4d6b63)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1a17);--ink:light-dark(#10211d,#eaf3ee);--soft:light-dark(#4b5d58,#a9bbb4);--rule:light-dark(#c9d5d0,#2b433d);--deep:#00463c;--bar:light-dark(#00463c,#7fa79d);--lime:#e6f5c8;--coral:#ff6f59;--field:light-dark(#e6f5c8,#12332c);--mute:light-dark(#9fb3ac,#4d6b63)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:16px;scroll-behavior:smooth}
@@ -37,7 +37,8 @@ nav a,.act a{display:inline-flex;align-items:center;min-height:44px}nav a{text-d
 .fig p{max-width:62ch;margin-top:8px}.fig a{display:inline-flex;align-items:center;min-height:44px;margin-right:20px;font-weight:600}
 dl{display:grid;gap:18px;align-content:start}dt{font-weight:600}dd{color:var(--soft)}
 footer{background:var(--deep);color:#fff}footer .act{margin:14px 0 0}footer .act a:first-child{background:none;color:inherit;padding:0;font-weight:400;text-decoration:underline}.reach{display:flex;flex-wrap:wrap;gap:14px 56px;margin-top:24px}.reach dd{color:#fff}.reach a{display:inline-flex;align-items:center;min-height:44px;font-size:18px}
-@media(max-width:760px){.intro{flex-direction:column-reverse;align-items:flex-start}.intro img{width:170px}.two,.job{grid-template-columns:minmax(0,1fr)}.two{gap:0}.two>dl+dl{margin-top:18px}}
+.time{margin-top:28px}.g{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:14px 48px;align-items:center}.g span{font-size:14px;color:var(--soft)}.g strong{display:block;font-size:16px;color:var(--ink)}.tr{position:relative;height:44px;background:linear-gradient(var(--rule),var(--rule)) center/100% 1px no-repeat}.tr button{position:absolute;top:0;height:44px;padding:0;border:0;border-block:6px solid var(--bg);border-radius:10px;background:var(--bar);cursor:pointer}.tr button:hover,.tr .on{background:var(--coral)}.tr button:focus-visible{outline:3px solid var(--ink);outline-offset:1px}.ax{position:relative;height:22px;font-size:14px}.ax em{position:absolute;font-style:normal;border-left:1px solid var(--soft);padding-left:6px}#say{margin-top:14px;font-weight:600}
+@media(max-width:760px){.g{grid-template-columns:minmax(0,1fr);gap:4px}.g>span:not(:first-child){margin-top:10px}.g>span:empty{display:none}.intro{flex-direction:column-reverse;align-items:flex-start}.intro img{width:170px}.two,.job{grid-template-columns:minmax(0,1fr)}.two{gap:0}.two>dl+dl{margin-top:18px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <header class="band top"><div class="in">
@@ -54,6 +55,10 @@ footer{background:var(--deep);color:#fff}footer .act{margin:14px 0 0}footer .act
 </div></header>
 <main>
 <section class="band" id="experience"><div class="in"><h2>Experience</h2>
+<div class="time" role="group" aria-label="Career timeline"><div class="g"><span><strong>Broadlab</strong>Data Analyst</span><div class="tr"><button type="button" style="left:43.90%;width:calc(14.63% - 2px)" data-t="Broadlab: Reports &amp; Insights Analyst, Feb to Aug 2025" aria-label="Broadlab: Reports &amp; Insights Analyst, Feb to Aug 2025"></button><button type="button" style="left:58.54%;width:calc(14.63% - 2px)" data-t="Broadlab: Junior Data Analyst, Aug 2025 to Feb 2026" aria-label="Broadlab: Junior Data Analyst, Aug 2025 to Feb 2026"></button><button type="button" style="left:73.17%;width:calc(19.51% - 2px)" data-t="Broadlab: Data Analyst, Feb to Sep 2026" aria-label="Broadlab: Data Analyst, Feb to Sep 2026" class=on></button></div>
+<span><strong>Ashurst LLP</strong>Operations Analyst / Floor Ambassador</span><div class="tr"><button type="button" style="left:17.07%;width:calc(26.83% - 2px)" data-t="Ashurst LLP: Operations Analyst / Floor Ambassador, Mar 2024 to Feb 2025" aria-label="Ashurst LLP: Operations Analyst / Floor Ambassador, Mar 2024 to Feb 2025"></button></div>
+<span><strong>CSL Seqirus</strong>Pharmaceutical Account Executive</span><div class="tr"><button type="button" style="left:0.00%;width:calc(17.07% - 2px)" data-t="CSL Seqirus: Pharmaceutical Account Executive, Aug 2023 to Feb 2024" aria-label="CSL Seqirus: Pharmaceutical Account Executive, Aug 2023 to Feb 2024"></button></div>
+<span></span><div class="ax"><em style="left:12.2%">2024</em><em style="left:41.5%">2025</em><em style="left:70.7%">2026</em></div></div><p id="say" aria-live="polite">Broadlab: Data Analyst, Feb to Sep 2026</p></div>
 <article class="job"><div><h3>Data Analyst, Broadlab</h3><p>London, Feb 2025 to Sep 2026</p><p>Joined as Reports &amp; Insights Analyst, then Junior Data Analyst (Aug 2025) and Data Analyst (Feb 2026)</p></div><ul>
 <li>Wrote reusable SQL in Snowflake and AWS Athena, and used embedded Looker, to pull performance data on demand.</li>
 <li>Built dashboards in Sigma and Excel for technical and non-technical stakeholders.</li>
@@ -61,7 +66,7 @@ footer{background:var(--deep);color:#fff}footer .act{margin:14px 0 0}footer .act
 <li>Built the internal automation for creating and implementing tracking tags, using VS Code, Claude AI and Snowflake.</li>
 <li>Led tracking across websites, apps and single-page applications including DAZN, and designed a footfall measurement framework for Polestar’s nationwide retail network.</li>
 <li>Mentored incoming analysts through a change of team and technology.</li></ul></article>
-<article class="job"><div><h3>Operations Analyst / Floor Ambassador, Ashurst LLP</h3><p>London, Mar 2024 to Mar 2025</p></div><ul>
+<article class="job"><div><h3>Operations Analyst / Floor Ambassador, Ashurst LLP</h3><p>London, Mar 2024 to Feb 2025</p></div><ul>
 <li>Built a workflow tracking system with live Power BI dashboards, replacing static spreadsheet reports.</li>
 <li>Automated data entry, saving 16.6 hours per employee per month: about 430 hours and £6,665 a year.</li>
 <li>Trained the team on the new system.</li></ul></article>
@@ -80,4 +85,7 @@ footer{background:var(--deep);color:#fff}footer .act{margin:14px 0 0}footer .act
 <dl><div><dt>Certifications</dt><dd>Microsoft Power BI Data Analyst Associate, in progress<br>Tableau for Data Visualisation, Analyst Builder, 2025<br>MySQL for Data Analytics, Analyst Builder, 2024<br>Microsoft Excel Advanced, Udemy, 2024</dd></div><div><dt>Education</dt><dd>BSc Biotechnology with Entrepreneurship, University of Manchester, 2018 to 2022</dd></div><div><dt>Volunteering</dt><dd>Mentor to career-changers moving into data, 2025 to present<br>English teaching with Brainstorm English, Chiang Mai, 2026<br>Reading volunteer with Chapter One, 2025 to 2026</dd></div></dl>
 </div></div></section></main>
 <footer class="band" id="contact"><div class="in"><h2>Get in touch</h2><p class="lead" style="margin-bottom:0">I’m interested in data analyst roles in Melbourne. Email, call or message me on WhatsApp.</p><dl class="reach"><div><dt>Email</dt><dd><a href="mailto:zenokhairy@icloud.com">zenokhairy@icloud.com</a></dd></div><div><dt>Phone (Australia)</dt><dd><a href="tel:+61494933127">0494 933 127</a></dd></div><div><dt>WhatsApp</dt><dd><a href="https://wa.me/447762001173">+44 7762 001173</a></dd></div></dl><div class="act"><a href="https://www.linkedin.com/in/zenoburchi-khairy/">LinkedIn</a><a href="https://github.com/Z3nhoom">GitHub</a></div></div></footer>
+<script>{const say=document.getElementById('say'),bs=[...document.querySelectorAll('.tr button')];
+const pick=b=>{bs.forEach(x=>x.classList.toggle('on',x===b));say.textContent=b.dataset.t};
+bs.forEach(b=>{for(const e of['click','pointerenter','focus'])b.addEventListener(e,()=>pick(b))})}</script>
 </body></html>
